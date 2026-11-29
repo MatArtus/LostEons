@@ -147,7 +147,7 @@ export const tracks: Track[] = [
     recorded: "Chancery studio (2025)",
   },
   {
-    title: "The Weight of the Shortcut",
+    title: "Weight of the Shortcut",
     credits: [
       { who: "Cedric", plays: "electric guitars & vocals" },
       { who: "Etienne", plays: "electric guitars & synthesizers" },

@@ -1,6 +1,6 @@
 export const band = {
   name: "The Lost Eons",
-  tagline: "Heavy. Loud. Timeless.",
+  tagline: "Heavy. Psych. Timeless.",
   // Used for search results and link previews.
   description:
     "The Lost Eons: rock, indie rock and psychedelia from Paris. New album Common Absence coming soon.",
@@ -38,7 +38,7 @@ export const members: Member[] = [
 // The new album. Set status to "out" once it's released.
 export const album = {
   title: "Common Absence",
-  status: "upcoming" as "upcoming" | "out",
+  status: "Release on 12/04/2026" as "Release on 12/04/2026" | "out",
   label: "Psyjazzpop Productions",
   credits: [
     "All songs written and performed by The Lost Eons",

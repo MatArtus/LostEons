@@ -39,7 +39,7 @@ import { band, album, sections } from "../data/site";
     </h1>
     <p class="text-xs font-semibold tracking-[0.28em] uppercase text-cream/90 drop-shadow-[0_2px_12px_oklch(0.14_0.035_300/0.8)]">
       New album <span aria-hidden="true" class="mx-1.5 text-surf/70">·</span>
-      {album.status === "upcoming" ? "Coming soon" : "Out now"}
+      {album.status === "upcoming" ? `Release on ${album.releaseDate}` : "Out now"}
     </p>
     <p class="max-w-xl text-base font-light italic text-mist drop-shadow-[0_2px_12px_oklch(0.14_0.035_300/0.8)]">
       {band.tagline}

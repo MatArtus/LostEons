@@ -38,7 +38,9 @@ export const members: Member[] = [
 // The new album. Set status to "out" once it's released.
 export const album = {
   title: "Common Absence",
-  status: "Release on 12/04/2026" as "Release on 12/04/2026" | "out",
+  status: "upcoming" as "upcoming" | "out",
+  /** Shown in the hero while the album is upcoming. */
+  releaseDate: "12/04/2026",
   label: "Psyjazzpop Productions",
   credits: [
     "All songs written and performed by The Lost Eons",

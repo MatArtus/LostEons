@@ -10,7 +10,7 @@ The five musicians all play in other projects, and come together every two years
   email: "contact@losteons.example",
   social: {
     instagram: "https://www.instagram.com/thelosteons",
-    facebook: "https://facebook.com/the-lost-eons",
+    facebook: "https://www.facebook.com/share/1E8gMkoXfy/",
     youtube: "",
     spotify: "https://open.spotify.com/artist/3u2OB1h8muy6SUFhqq1SZn",
     deezer: "https://www.deezer.com/en/artist/287058581",

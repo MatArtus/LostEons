@@ -1,12 +1,13 @@
 ---
-import { band, streamingLink, orderLink } from "../data/site";
+import { band, album, streamingLink, orderLink } from "../data/site";
 import PlatformIcon from "./PlatformIcon.astro";
 
+// Album pages first; the artist page fills in for any platform without one.
 const platforms = [
-  { name: "Spotify", href: band.social.spotify },
-  { name: "Deezer", href: band.social.deezer },
-  { name: "Bandcamp", href: band.social.bandcamp },
-  { name: "Apple Music", href: band.social.appleMusic },
+  { name: "Spotify", href: album.links.spotify || band.social.spotify },
+  { name: "Deezer", href: album.links.deezer || band.social.deezer },
+  { name: "Bandcamp", href: album.links.bandcamp || band.social.bandcamp },
+  { name: "Apple Music", href: album.links.appleMusic || band.social.appleMusic },
 ].filter((p) => p.href);
 ---
 

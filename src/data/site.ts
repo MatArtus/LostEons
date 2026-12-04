@@ -3,7 +3,7 @@ export const band = {
   tagline: "Heavy. Psych. Timeless.",
   // Used for search results and link previews.
   description:
-    "The Lost Eons: rock, indie rock and psychedelia from Paris. New album Common Absence coming soon.",
+    "The Lost Eons: rock, indie rock and psychedelia from Paris. New album Common Absence out now.",
   bio: `The Lost Eons is a Parisian rock band formed in 2019, blending the haunting psychedelia of Pink Floyd with the melancholy melodies of Radiohead and the artful edge of Sonic Youth.
 
 The five musicians all play in other projects, and come together every two years for an immersive week of jamming and recording. Their new album, Common Absence, was recorded mostly at Chancery studio across 2025 and 2026.`,
@@ -38,9 +38,16 @@ export const members: Member[] = [
 // The new album. Set status to "out" once it's released.
 export const album = {
   title: "Common Absence",
-  status: "upcoming" as "upcoming" | "out",
+  status: "out" as "upcoming" | "out",
   /** Shown in the hero while the album is upcoming. */
   releaseDate: "12/04/2026",
+  /** Album pages used by the Listen section. Leave one empty to fall back to the band's artist page. */
+  links: {
+    spotify: "https://open.spotify.com/album/1R3LbnhFo4DnvcOejO4Uva",
+    deezer: "https://www.deezer.com/en/album/1158306451",
+    bandcamp: "https://thelosteons.bandcamp.com/album/common-absence",
+    appleMusic: "https://music.apple.com/us/album/common-absence/6840640784",
+  },
   label: "Psyjazzpop Productions",
   credits: [
     "All songs written and performed by The Lost Eons",

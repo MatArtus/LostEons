@@ -278,16 +278,19 @@ export const shows: ShowDate[] = [
   // Add upcoming tour dates here.
 ];
 
-// Sections that stay hidden until they have content:
-// - Watch (and its menu link) appears once a video has a youtubeId.
-// - Live (its menu link and the hero's "Tour Dates" button) appears once a show is listed.
-export const sections = {
-  watch: publishedVideos.length > 0,
-  live: shows.length > 0,
-};
-
-export const streamingLink = "https://your-fanlink-or-smartlink-url.example";
-export const orderLink = "https://your-store-or-fanlink-url.example";
+// Leave a link empty to hide its button in the Listen section.
+export const streamingLink = ""; // e.g. a fanlink / smartlink URL
+export const orderLink = ""; // e.g. a store or merch URL
 
 // Mailing list form action, e.g. a Mailchimp/ConvertKit/Buttondown embed form URL.
 export const signupFormAction = "";
+
+// Sections that stay hidden until they have content:
+// - Watch (and its menu link) appears once a video has a youtubeId.
+// - Live (its menu link and the hero's "Tour Dates" button) appears once a show is listed.
+// - Sign Up (and its menu link) appears once signupFormAction is set.
+export const sections = {
+  watch: publishedVideos.length > 0,
+  live: shows.length > 0,
+  signup: signupFormAction !== "",
+};

@@ -6,7 +6,7 @@ import { signupFormAction } from "../data/site";
   <h2 class="mb-4 heading">Sign Up</h2>
   <p class="mb-8 text-mist">Stay up to date with new music, tour dates, and news.</p>
   <form
-    action={signupFormAction || undefined}
+    action={signupFormAction}
     method="post"
     target="_blank"
     class="flex flex-col gap-3 sm:flex-row"
@@ -27,10 +27,4 @@ import { signupFormAction } from "../data/site";
       Sign Up
     </button>
   </form>
-  {!signupFormAction && (
-    <p class="mt-4 text-xs text-haze">
-      Wire this form up to a mailing list provider by setting `signupFormAction` in
-      `src/data/site.ts`.
-    </p>
-  )}
 </section>
